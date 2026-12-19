@@ -1,0 +1,97 @@
+:root {
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --text: #1c2333;
+  --muted: #667085;
+  --line: #e4e7ee;
+  --brand: #3b5bdb;
+  --brand-dark: #2f49b0;
+  --danger: #c92a2a;
+  --ok: #2b8a3e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.45;
+}
+
+.app { max-width: 1200px; margin: 0 auto; padding: 24px 16px 48px; }
+header h1 { margin: 0 0 4px; font-size: 1.8rem; }
+header p { margin: 0 0 20px; color: var(--muted); }
+
+main { display: grid; grid-template-columns: 340px 1fr; gap: 20px; align-items: start; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  min-width: 0;
+}
+.card h2 { margin: 0 0 14px; font-size: 1.15rem; }
+
+.form label { display: block; margin-bottom: 14px; font-weight: 600; font-size: 0.9rem; }
+.form input, .form textarea {
+  display: block; width: 100%; margin-top: 6px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 8px; font: inherit; background: #fff;
+}
+.form input:focus, .form textarea:focus, select:focus {
+  outline: 2px solid var(--brand); outline-offset: 1px; border-color: var(--brand);
+}
+.hint { display: block; text-align: right; font-weight: 400; font-size: 0.75rem; color: var(--muted); }
+
+button {
+  font: inherit; cursor: pointer; border: none; border-radius: 8px;
+  padding: 10px 16px; background: var(--brand); color: #fff; font-weight: 600;
+}
+button:hover:not(:disabled) { background: var(--brand-dark); }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+button.ghost { background: #fff; color: var(--text); border: 1px solid var(--line); }
+button.ghost:hover:not(:disabled) { background: var(--bg); }
+button.small { padding: 4px 10px; font-size: 0.78rem; background: #fff; color: var(--brand); border: 1px solid var(--brand); }
+button.small:hover:not(:disabled) { background: #edf1ff; }
+.form button[type="submit"] { width: 100%; }
+
+.msg { margin: 12px 0 0; padding: 10px 12px; border-radius: 8px; font-size: 0.9rem; }
+.msg.error { background: #fff0f0; color: var(--danger); }
+.msg.ok { background: #ebfbee; color: var(--ok); }
+
+.dash-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.dash-head h2 { margin: 0; }
+.controls { display: flex; gap: 8px; }
+select { padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; font: inherit; background: #fff; }
+
+.empty { color: var(--muted); padding: 24px 0; text-align: center; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th { text-align: left; padding: 8px 10px; color: var(--muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 1px solid var(--line); }
+td { padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.wide { min-width: 260px; }
+.sub { color: var(--muted); font-size: 0.78rem; }
+.sub.warn { color: #b25e09; margin-top: 4px; }
+.msgtext { color: var(--muted); margin-bottom: 6px; font-style: italic; overflow-wrap: anywhere; }
+details { margin-top: 4px; }
+summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+details p { margin: 6px 0 0; padding: 8px 10px; background: var(--bg); border-radius: 8px; }
+.actions { display: flex; flex-direction: column; gap: 4px; margin-top: 8px; align-items: flex-start; }
+
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; background: #eef0f5; color: #475467; white-space: nowrap; }
+.cat-sales { background: #e7f5ff; color: #1864ab; }
+.cat-support { background: #f3f0ff; color: #5f3dc4; }
+.cat-appointment { background: #e6fcf5; color: #087f5b; }
+.cat-billing { background: #fff4e6; color: #d9480f; }
+.cat-spam { background: #f1f3f5; color: #868e96; }
+.cat-needs-manual-review { background: #fff9db; color: #a66b00; }
+.urg-high { background: #ffe3e3; color: #c92a2a; }
+.urg-medium { background: #fff3bf; color: #a66b00; }
+.urg-low { background: #d3f9d8; color: #2b8a3e; }
+.st-new { background: #dbe4ff; color: #364fc7; }
+.st-reviewed { background: #fff3bf; color: #a66b00; }
+.st-resolved { background: #d3f9d8; color: #2b8a3e; }
