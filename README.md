@@ -3,7 +3,7 @@
 A small full-stack app. A user submits a customer inquiry; the backend asks an LLM (Google Gemini) to triage it into a **category**, **urgency**, **one-line summary** and **suggested reply**, saves everything to PostgreSQL, and a dashboard lets you review and update the status of each inquiry.
 
 * **Live app:** *https://smart-inbox-eight.vercel.app*
-* **API:** *https://smart-inbox-api-nu3v.onrender.com*
+* **API:** *https://smart-inbox-api-nu3v.onrender.com/health*
 
 ## Tech stack
 
